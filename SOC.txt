@@ -1,6 +1,19 @@
-Question 1
+1)
 C
 
-Question 2
+2)
 A
+
+5) 
+You have a Microsoft 365 E5 subscription that contains two users named User1 and User2 and uses Microsoft Copilot for Security.
+From the Copilot for Security portal, User1 starts a session and creates the following prompts:
+• Prompt1: Provides access to the Entra plugin
+• Prompt2: Provides access to the Intune plugin
+• Prompt3: Provides access to the Entra pluginUser1 shares the session with User2.
+User2 does NOT have access to Microsoft Intune.
+For which prompts can User2 view results during the shared session?
+
+E.Prompt1, Prompt2, and Prompt3
+
+viewing a shared Security Copilot session does not require the recipient to have access to the underlying plugins or their data.
 
