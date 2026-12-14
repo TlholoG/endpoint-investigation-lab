@@ -17,3 +17,14 @@ E.Prompt1, Prompt2, and Prompt3
 
 viewing a shared Security Copilot session does not require the recipient to have access to the underlying plugins or their data.
 
+6) You are investigating an incident by using Microsoft 365 Defender. ( Case Study 3) 
+You need to create an advanced hunting query to count failed sign-in authentications on three devices named CFOLaptop, 
+CEOLaptop, and COOLaptop.
+How should you complete the query? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Select and Place:
+
+DeviceLogonEvents
+| where DeviceName in ("CFOLaptop", "CEOLaptop", "COOLaptop") and
+    ActionType == "LogonFailed"
+| summarize LogonFailures=count() by DeviceName, LogonType
