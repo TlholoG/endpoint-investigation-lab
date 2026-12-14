@@ -28,3 +28,36 @@ DeviceLogonEvents
 | where DeviceName in ("CFOLaptop", "CEOLaptop", "COOLaptop") and
     ActionType == "LogonFailed"
 | summarize LogonFailures=count() by DeviceName, LogonType
+
+7) 
+You are informed of an increase in malicious email being received by users.
+You need to create an advanced hunting query in Microsoft 365 Defender to identify whether the accounts of the email recipients were compromised. 
+The query must return the most recent 20 sign-ins performed by the recipients within an hour of receiving the known malicious email.
+How should you complete the query? 
+To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+Dropdown	Selection
+D1	EmailEvents
+D2	IdentityLogonEvents
+D3	top 20
+
+10) 
+You have a Microsoft 365 E5 subscription that uses Microsoft Defender and an Azure subscription that uses Azure Sentinel.
+You need to identify all the devices that contain files in emails sent by a known malicious email sender. 
+The query will be based on the match of the SHA256 hash.How should you complete the query? 
+To answer, select the appropriate options in the answer area.NOTE: Each correct selection is worth one point.
+
+EmailAttachmentInfo
+| where SenderFromAddress =~ "MaliciousSender@example.com"
+| where isnotempty(SHA256)
+| join (
+    DeviceFileEvents
+    | project FileName, SHA256
+) on SHA256
+| project Timestamp, FileName, SHA256, DeviceName, DeviceId,
+    NetworkMessageId, SenderFromAddress, RecipientEmailAddress
+
+18) You have a third-party security information and event management (SIEM) solution.
+You need to ensure that the SIEM solution can generate alerts for Azure Active Directory (Azure AD) sign-events in near real time. 
+( Case Study 3) What should you do to route events to the SIEM solution?
