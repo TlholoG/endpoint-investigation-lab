@@ -480,10 +480,109 @@ F. RDP, RPC, and SMB
 You have a Microsoft 365 E5 subscription that uses Microsoft Copilot for Security. 
 Copilot for Security has the default settings configured.
 You need to ensure that a user named User can use Copilot for Security to perform the following tasks:
-• Upload files.• View the usage dashboard.
+• Upload files.
+• View the usage dashboard.
 • Share promptbooks with all users.
 The solution must follow the principle of least privilegeWhich role should you assign to User?
 
 A.Copilot owner
 
+125)
+You need to configure Microsoft Cloud App Security to generate alerts and trigger remediation actions in response to external sharing of confidential files.
+( Case Study 3) Which two actions should you perform in the Cloud App Security portal? 
+Each correct answer presents part of the solution.
+
+1. From Settings, select Information Protection → Azure Information Protection, then select Automatically scan new files for Azure Information Protection classification labels and content inspection warnings.
+
+2. From Settings, select Information Protection → Files, then enable file monitoring.
+
+126) 
+You have a Microsoft 365 E5 subscription that uses Microsoft Copilot for Security.
+You start a Copilot for Security session and enter five prompts that each provide responses.
+You need to create a promptbook that will use the prompts but will NOT contain the responses. 
+The solution must minimize administrative effort.What should you do?
+
+A. Select each prompt, and then select Create promptbook.
+
+127) 
+You need to complete the query for failed sign-ins to meet the technical requirements. 
+Where can you find the column name to complete the where clause?
+
+D. the query windows of the Log Analytics workspace
+
+128)
+You are configuring Microsoft Defender for Cloud Apps.
+You have a custom threat detection policy based on the IP address ranges of your company’s United States-based offices.
+( Case Study 3)You receive many alerts related to impossible travel and sign-ins from risky IP addresses.
+You determine that 99% of the alerts are legitimate sign-ins from your corporate offices.You need to prevent alerts for legitimate sign-ins from known locations.
+Which two actions should you perform? Each correct answer presents part of the solution.NOTE: Each correct selection is worth one point.
+
+B. Add the IP addresses to the corporate address range category.
+E. Create an activity policy that has an exclusion for the IP addresses.
+
+133)
+You have an Azure subscription linked to an Azure Active Directory (Azure AD) tenant. 
+The tenant contains two users named User1 and User2. 
+You plan to deploy Azure Defender.
+You need to enable User1 and User2 to perform tasks at the subscription level as shown in the following table.
+
+User	Task
+User1	• Assign initiatives
+        • Edit security policies
+        • Enable automatic provisioning
+User2	
+        • View alerts and recommendations
+        • Apply security recommendations
+        • Dismiss alerts
+
+User	Role
+User1	Owner
+User2	Contributor
+
+134)
+You have a Microsoft 365 E5 subscription that contains 200 Windows 10 devices enrolled in Microsoft Defender for Endpoint.
+You need to ensure that users can access the devices by using a remote shell connection directly from the Microsoft 365 Defender portal. 
+The solution must use the principle of least privilege.
+What should you do in the Microsoft 365 Defender portal? 
+To answer, select the appropriate options in the answer area
+NOTE: Each correct selection is worth one point.
+
+Answer area	                                    Selection
+To configure Microsoft Defender for Endpoint	Turn on Live Response
+To configure the devices	                    Create a device group that contains the devices and set Automation level to No automated response
+
+139)
+You have a Microsoft 365 E5 subscription that is linked to a hybrid Azure AD tenant.
+You need to identify all the changes made to Domain Admins group during the past 30 days.
+What should you use? ( Case Study 3 )
+
+A.the Modifications of sensitive groups report in Microsoft Defender for Identity
+
+140)
+You have a Microsoft 365 subscription. 
+The subscription uses Microsoft 365 Defender and has data loss prevention (DLP) policies that have aggregated alerts configured. 
+( Case Study 3 ) You need to identify the impacted entities in an aggregated alert.
+What should you review in the DLP alert management dashboard of the Microsoft 365 compliance center?
+
+A. the Events tab of the alert
+
+144)
+You have an Azure subscription that contains the users shown in the following table.
+Name	Role
+User1	Security administrator
+User2	Security reader
+User3	Contributor
+
+You need to delegate the following tasks:
+-Enable Microsoft Defender for Servers on virtual machines.
+-Review security recommendations and enable server vulnerability scans.
+The solution must use the principle of least privilege. Which user should perform each task? 
+To answer, drag the appropriate users to the correct tasks. 
+Each user may be used once, more than once, or not at all. 
+You may need to drag the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.Select and Place:
+
+Task	                                                                User	Assigned role
+Enable Microsoft Defender for Servers on virtual machines	            User1	Security Administrator
+Review security recommendations and enable server vulnerability scans	User3	Contributor
 
