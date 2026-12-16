@@ -58,7 +58,36 @@ EmailAttachmentInfo
 | project Timestamp, FileName, SHA256, DeviceName, DeviceId,
     NetworkMessageId, SenderFromAddress, RecipientEmailAddress
 
-18) You have a third-party security information and event management (SIEM) solution.
+18) 
+You have a third-party security information and event management (SIEM) solution.
 You need to ensure that the SIEM solution can generate alerts for Azure Active Directory (Azure AD) sign-events in near real time. 
 ( Case Study 3) What should you do to route events to the SIEM solution?
 
+39)
+Task	                                                                User	Role
+Enable Microsoft Defender for Servers on virtual machines	            User1	Security Administrator
+Review security recommendations and enable server vulnerability scans	User3	Contributor
+
+41) 
+Your company has an on-premises network that uses Microsoft Defender for Identity.
+The Microsoft Secure Score for the company includes a security assessment associated with unsecure Kerberos delegation.
+You need remediate the security risk.What should you do?
+
+C. Modify the properties of the computer objects listed as exposed entities.
+
+
+43)
+You have a Microsoft 365 E5 subscription that uses Microsoft 365 Defender.
+You need to review new attack techniques discovered by Microsoft and identify vulnerable resources in the subscription. 
+The solution must minimize administrative effort.Which blade should you use in the Microsoft 365 Defender portal?
+
+B.Threat analytics
+
+46)
+You have an Azure subscription that has Azure Defender enabled for all supported resource types.You create an Azure logic app named LA1.
+You plan to use LA1 to automatically remediate security risks detected in Azure Security Center.
+You need to test LA1 in Security Center.What should you do? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point
+
+Set the LA1 trigger to: When an Azure Security Center Recommendation is created or triggered
+Trigger the execution of LA1 from:	Workflow automation
