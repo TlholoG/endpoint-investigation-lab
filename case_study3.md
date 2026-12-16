@@ -1,7 +1,6 @@
-.. 6) 18) 19) 20) 21) 32) 33)
+.. 6) 18) 19) 20) 21) 32) 33) 107pg302) 109pg307) 110pg309) 111pg312)
 
 Case study 3 (Mitigate threats using Microsoft 365 Defender )
-
 
 Overview
 Litware Inc. is a renewable company.
@@ -21,13 +20,11 @@ All Microsoft Cloud App Security built-in anomaly detection policies are enabled
 Azure EnvironmentLitware has an Azure subscription linked to the litware.com Azure AD tenant.
 The subscription contains resources in the East US Azure region as shown in the following table.
 
-
 | Name | Type                    | Description                                                                          |
 | ---- | ----------------------- | ------------------------------------------------------------------------------------ |
 | LA1  | Log Analytics workspace | Contains logs and metrics collected from all Azure resources and on-premises servers |
 | VM1  | Virtual machine         | Server that runs Windows Server 2019                                                 |
 | VM2  | Virtual machine         | Server that runs Ubuntu 18.04 LTS                                                    |
-
 
 Network Environment
 
@@ -37,24 +34,18 @@ On-premises Environment
 
 The on-premises network contains the computers shown in the following table.
 
-
 | Name    | Operating system    | Office | Description                                                             |
 | ------- | ------------------- | ------ | ----------------------------------------------------------------------- |
 | DC1     | Windows Server 2019 | Boston | Domain controller in litware.com that connects directly to the internet |
 | CLIENT1 | Windows 10          | Boston | Domain-joined client computer                                           |
 
-
 Current problems
 
 Cloud App Security frequently generates false positive alerts when users connect to both offices simultaneously.
 
-
-
 Planned Changes
 
 Litware plans to implement the following changes:-Create and configure Azure Sentinel in the Azure subscription.-Validate Azure Sentinel functionality by using Azure AD test user accounts.
-
-
 
 Business Requirements
 
@@ -68,36 +59,25 @@ Litware identifies the following business requirements:
 
 -All domain controllers must be protected by using Microsoft Defender for Identity.
 
-
-
 Azure Information Protection Requirements
 
 All files that have security labels and are stored on the Windows 10 computers must be available from the Azure Information Protection – Data discovery dashboard.
-
-
 
 Microsoft Defender for Endpoint requirements
 
 All Cloud App Security unsanctioned apps must be blocked on the Windows 10 computers by using Microsoft Defender for Endpoint.
 
-
-
 Microsoft Cloud App Security requirements
 
 Cloud App Security must identify whether a user connection is anomalous based on tenant-level data.
-
-
 
 Azure Defender Requirements
 
 All servers must send logs to the same Log Analytics workspace.
 
-
-
 Azure Sentinel Requirements
 
 Litware must meet the following Azure Sentinel requirements:
-
 
 -Integrate Azure Sentinel and Cloud App Security.
 

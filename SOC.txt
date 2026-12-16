@@ -363,4 +363,45 @@ Location	            Correct selection
 Defender for Cloud	    Add an environment
 AzDO1	                Install an extension
 
+94) 
+You have an Azure subscription that uses Microsoft Defender for Cloud.
+You need to create a workflow that will send a Microsoft Teams message to the IT department of your company when a new Microsoft Secure Score action is generated.
+Which three actions should you perform in sequence?
 
+1. Create an Azure Logic App that includes the Defender for Cloud regulatory compliance assessment trigger.
+2. Configure a trigger condition.
+3. Configure workflow automation.
+
+96) 
+You have an Azure subscription that uses Microsoft Defender for Cloud.
+You create a Google Cloud Platform (GCP) organization named GCP1.
+You need to onboard GCP1 to Defender for Cloud by using the native cloud connector. 
+The solution must ensure that all future GCP projects are onboarded automatically.
+What should you include in the solution? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+Answer area	    Selection
+Create	        A management project and a custom role
+By	            Running a script in GCP Cloud Shell
+
+
+108)
+You are investigating an incident by using Microsoft 365 Defender.
+You need to create an advanced hunting query to detect failed sign-in authentications on three devices named CFOLaptop, CEOLaptop, and COOLaptop.
+How should you complete the query?
+
+DeviceLogonEvents
+| where DeviceName in ("CFOLaptop", "CEOLaptop", "COOLaptop") and
+    ActionType == "LogonFailed"
+| summarize LogonFailures=count() by DeviceName, LogonType
+
+
+111)
+Your company uses line-of-business apps that contain Microsoft Office VBA macros.
+You plan to enable protection against downloading and running additional payloads from the Office VBA macros as additional child processes.
+You need to identify which Office VBA macros might be affected.
+Which two commands can you run to achieve the goal?
+
+Set-MpPreference -AttackSurfaceReductionRules_Ids D4F940AB-401B-4EFC-AADC-AD5F3C50688A -AttackSurfaceReductionRules_Actions AuditMode
+
+Add-MpPreference -AttackSurfaceReductionRules_Ids D4F940AB-401B-4EFC-AADC-AD5F3C50688A -AttackSurfaceReductionRules_Actions AuditMode
