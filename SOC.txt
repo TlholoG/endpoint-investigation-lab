@@ -99,6 +99,33 @@ You need to verify that an attack on the virtual machine triggers an alert in Az
 Each correct answer presents part of the solution.
 NOTE: Each correct selection is worth one point.
 
-A. cp /bin/echo ./asc_alerttest_662jfi039nMost Voted
+A. cp /bin/echo ./asc_alerttest_662jfi039n
 D. ./asc_alerttest_662jfi039n testing eicar pipe
+
+51)
+Your company uses Azure Security Center and Azure Defender.
+The security operations team at the company informs you that it does NOT receive email notifications for security alerts.
+What should you configure in Security Center to enable the email notifications?
+
+C. Pricing & settings
+
+52) 
+You have resources in Azure and Google cloud.
+You need to ingest Google Cloud Platform (GCP) data into Azure Defender.
+In which order should you perform the actions? 
+To answer, move all actions from the list of actions to the answer area and arrange them in the correct order.
+Select and Place:
+
+1	Configure the GCP Security Command Center.
+2	Enable Security Health Analytics.
+3	Enable the GCP Security Command Center API.
+4	Create a dedicated service account and a private key.
+5	From Azure Security Center, add cloud connectors.
+
+55) 
+You have an Azure subscription that has Azure Defender enabled for all supported resource types.
+You need to configure the continuous export of high-severity alerts to enable their retrieval from a third-party security information and event management (SIEM) solution.
+To which service should you export the alerts?
+
+C. Azure Event Hubs
 
