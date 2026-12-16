@@ -1,4 +1,4 @@
-.. 6) 18) 19) 20) 21)
+.. 6) 18) 19) 20) 21) 32) 33)
 
 Case study 3 (Mitigate threats using Microsoft 365 Defender )
 

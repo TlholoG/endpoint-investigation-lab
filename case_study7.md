@@ -1,4 +1,4 @@
-.. 27) 
+.. 27) 28)
 
 Case study 7 (Mitigate threats using Microsoft Defender for Cloud)
 
