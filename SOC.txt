@@ -405,3 +405,85 @@ Which two commands can you run to achieve the goal?
 Set-MpPreference -AttackSurfaceReductionRules_Ids D4F940AB-401B-4EFC-AADC-AD5F3C50688A -AttackSurfaceReductionRules_Actions AuditMode
 
 Add-MpPreference -AttackSurfaceReductionRules_Ids D4F940AB-401B-4EFC-AADC-AD5F3C50688A -AttackSurfaceReductionRules_Actions AuditMode
+
+112)
+You have a Microsoft 365 subscription that uses Microsoft Defender XDR. 
+The subscription contains 500 Windows 11 devices that are onboarded to Microsoft Defender for Endpoint.
+You discover unauthorized changes to the membership of the Administrators group for the devices.
+You need to configure a solution that meets the following requirements:
+• Every hour, check the Administrators group membership of each endpoint.
+• When a change to the Administrators group membership is detected, create an incident in Microsoft Defender XDR.
+What should you create first?
+
+A. a device group
+
+113)
+DRAG DROP (Drag and Drop is not supported) You open the Cloud App Security portal as shown in the following exhibit.
+You need to remediate the risk for the Launchpad app.Which four actions should you perform in sequence?
+
+1. Select the app. (Launchpad)
+2. Tag the app as Unsanctioned.
+3. Generate a block script.
+4. Run the script on the source appliance.
+
+
+115)
+You have a Microsoft 365 subscription.You have the following KQL query
+
+DeviceEvents
+| where ActionType == "AntivirusDetection"
+
+You need to ensure that you can create a Microsoft Defender XDR custom detection rule by using the query.
+What should you add to the query?
+
+| summarize (Timestamp, ReportId)=arg_max(Timestamp, ReportId), count() by DeviceId
+
+116)
+You are investigating a potential attack that deploys a new ransomware strain. 
+( Case Study 3)You plan to perform automated actions on a group of highly valuable machines that contain sensitive information.
+You have three custom device groups.
+You need to be able to temporarily group the machines to perform actions on the devices.
+Which three actions should you perform?
+
+1. Add a tag to the machines.
+2. Assign a tag to the device group.
+3. Create a new device group that has a rank of 1.
+
+120)
+You implement Safe Attachments policies in Microsoft Defender for Office 365.
+Users report that email messages containing attachments take longer than expected to be received.
+You need to reduce the amount of time it takes to deliver messages that contain attachments without compromising security. 
+The attachments must be scanned for malware, and any messages that contain malware must be blocked.
+( Case Study 3) What should you configure in the Safe Attachments policies?
+
+A. Dynamic Delivery
+
+121) 
+You have a Microsoft 365 subscription that uses Microsoft Copilot for Security.
+You create a promptbook named Book1.
+For Book1, you need to create a prompt that contains an input named IncidentID.
+How should you format IncidentID?
+
+A. <IncidentID>
+
+123)
+You have a Microsoft 365 subscription that contains a user named User1 and two Windows devices named Device1 and Device2. 
+Device1 and Device2 are onboarded to Microsoft Defender for Endpoint.
+The following events occur.• User1 signs in to Device1.
+• Automatic attack disruption in Microsoft Defender XDR responds to an attack on Device1 and contains User1.
+• User1 attempts to connect to Device2.
+Which protocols will Device2 block when User1 attempts to connect to Device2?
+
+F. RDP, RPC, and SMB
+
+124)
+You have a Microsoft 365 E5 subscription that uses Microsoft Copilot for Security. 
+Copilot for Security has the default settings configured.
+You need to ensure that a user named User can use Copilot for Security to perform the following tasks:
+• Upload files.• View the usage dashboard.
+• Share promptbooks with all users.
+The solution must follow the principle of least privilegeWhich role should you assign to User?
+
+A.Copilot owner
+
+

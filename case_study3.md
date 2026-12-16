@@ -1,4 +1,4 @@
-.. 6) 18) 19) 20) 21) 32) 33) 107pg302) 109pg307) 110pg309) 111pg312)
+.. 6) 18) 19) 20) 21) 32) 33) 107pg302) 109pg307) 110pg309) 111pg312) 116pg322)
 
 Case study 3 (Mitigate threats using Microsoft 365 Defender )
 
