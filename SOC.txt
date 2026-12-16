@@ -315,3 +315,52 @@ Each correct answer presents part of the solution.NOTE: Each correct selection i
 A. From the workspace created by Defender for Cloud, set the data collection level to Common.
 E. From Defender for Cloud in the Azure portal, enable automatic provisioning for the virtual machines.
 
+86) 
+You have an Azure subscription that uses Microsoft Defender for Cloud.
+You have an Amazon Web Services (AWS) subscription. 
+The subscription contains multiple virtual machines that run Windows Server.
+You need to enable Microsoft Defender for Servers on the virtual machines.
+Which two actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct answer is worth one point.
+
+1. C. From Defender for Cloud, configure the AWS connector.
+2. E. From Defender for Cloud, configure auto-provisioning.
+
+87)
+You have an Azure subscription named Sub1 and an Azure DevOps organization named AzDO1. 
+AzDO1 uses Defender for Cloud and contains a project that has a YAML pipeline named Pipeline1.
+Pipeline1 outputs the details of discovered open source software vulnerabilities to Defender for Cloud.
+You need to configure Pipeline to output the results of secret scanning to Defender for Cloud.
+What should you add to Pipeline1? 
+To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+- task: MicrosoftSecurityDevOps@1
+  inputs:
+    categories: 'secrets'
+
+88)
+You create an Azure subscription named sub1.
+In sub1, you create a Log Analytics workspace named workspace1.
+You enable Microsoft Defender for Cloud and configure Defender for Cloud to use workspace1.
+You need to collect security event logs from the Azure virtual machines that report to workspace1.
+What should you do?
+
+A. From Defender for Cloud, modify Microsoft Defender for Servers plan settings.
+
+93) 
+You have an Azure subscription named Sub1 that uses Microsoft Defender for Cloud.
+You have an Azure DevOps organization named AzDO1.
+You need to integrate Sub1 and AzDO1. 
+The solution must meet the following requirements:
+• Detect secrets exposed in pipelines by using Defender for Cloud.
+• Minimize administrative effort.What should you do? 
+To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+
+Location	            Correct selection
+Defender for Cloud	    Add an environment
+AzDO1	                Install an extension
+
+

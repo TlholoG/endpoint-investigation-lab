@@ -1,7 +1,6 @@
-.. 27) 28)
+.. 27) 28) pg242) pg249)
 
 Case study 7 (Mitigate threats using Microsoft Defender for Cloud)
-
 
 Overview
 
@@ -21,7 +20,6 @@ Cloud Environment
 
 The cloud environment contains a Microsoft 365 subscription, an Azure subscription linked to the adatum.com tenant, and the resources shown in the following table.
 
-
 | Name      | Type                         | Description                                         |
 | --------- | ---------------------------- | --------------------------------------------------- |
 | Sentinel1 | Microsoft Sentinel workspace | Includes a custom hunting query named HuntingQuery1 |
@@ -30,7 +28,6 @@ The cloud environment contains a Microsoft 365 subscription, an Azure subscripti
 On-premises Environment
 
 The on-premises network contains the resources shown in the following table.
-
 
 | Name      | Type                 | Description                                                                                                      |
 | --------- | -------------------- | ---------------------------------------------------------------------------------------------------------------- |
@@ -45,7 +42,6 @@ Planned changes
 Adatum plans to perform the following changes:
 
 •Implement a query named rulequery1 that will include the following KQL query.
-
 
 ```kusto
 
