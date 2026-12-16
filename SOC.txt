@@ -91,3 +91,14 @@ NOTE: Each correct selection is worth one point
 
 Set the LA1 trigger to: When an Azure Security Center Recommendation is created or triggered
 Trigger the execution of LA1 from:	Workflow automation
+
+48) 
+You provision a Linux virtual machine in a new Azure subscription.
+You enable Azure Defender and onboard the virtual machine to Azure Defender.
+You need to verify that an attack on the virtual machine triggers an alert in Azure Defender.Which two Bash commands should you run on the virtual machine? 
+Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A. cp /bin/echo ./asc_alerttest_662jfi039nMost Voted
+D. ./asc_alerttest_662jfi039n testing eicar pipe
+
