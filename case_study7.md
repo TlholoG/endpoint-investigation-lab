@@ -1,4 +1,4 @@
-.. 27) 28) pg242) pg249)
+.. 27) 28) pg242) pg249) 170) 171) 172) 173) 176) 177) 178) 179) 180) 181) 184) 185) 186) 187) 188) 189) 190)
 
 Case study 7 (Mitigate threats using Microsoft Defender for Cloud)
 

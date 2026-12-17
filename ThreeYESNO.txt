@@ -21,3 +21,16 @@ based on the DeviceId column.	                                                  
 -The custom detection rule can be used to automate the deletion of a file based 
 on the SHA256 column.	                                                                    YES
 
+198)
+You manage the security posture of an Azure subscription that contains two virtual machines name vm1 and vm2.
+The secure score in Azure Security Center is shown in the Security Center exhibit.
+
+
+-Both virtual machines have inbound rules that allow access 
+from either Any or Internet ranges.	                                                        YES
+
+-Both virtual machines have management ports exposed 
+directly to the internet.                                                                   NO
+
+-If you enable just-in-time network access controls on all virtual 
+machines, you will increase the secure score by four point.                                 YES

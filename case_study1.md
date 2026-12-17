@@ -1,4 +1,4 @@
-.. pg266/271) pg279) pg288) 101pg290) 102pg292) 103pg294) 104pg296) 105pg298)
+.. pg266/271) pg279) pg288) 101) 102) 103) 104) 105) 166) 167) 169) 170) 239) 240) 242) 243)
 
 Case study 1 (Mitigate threats using Microsoft 365 Defender)
 
@@ -25,7 +25,6 @@ Fabrikam implements Microsoft Defender for Identity and Microsoft Defender for C
 Azure Environment
 
 Fabrikam has an Azure subscription that contains the resources shown in the following table.
-
 
 | Name     | Type                              | Description                                                                                                                                    |
 | -------- | --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -60,7 +59,7 @@ Fabrikam identifies the following business requirements:
 
 -Minimize administrative effort.
 
-Microsoft Defender for Cloud Apps 
+Microsoft Defender for Cloud Apps
 
 Requirements
 
@@ -68,13 +67,13 @@ Fabrikam identifies the following Microsoft Defender for Cloud Apps requirements
 
 Ensure that impossible travel alert policies are based on the previous activities of each user.
 
-Reduce the amount of impossible travel alerts that are false positives.Microsoft Defender for Identity 
+Reduce the amount of impossible travel alerts that are false positives.Microsoft Defender for Identity
 
 Requirements
 
 Minimize the administrative effort required to investigate the false positive alerts.
 
-Microsoft Defender for Cloud 
+Microsoft Defender for Cloud
 
 Requirements
 
