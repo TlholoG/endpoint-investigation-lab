@@ -586,3 +586,138 @@ Task	                                                                User	Assign
 Enable Microsoft Defender for Servers on virtual machines	            User1	Security Administrator
 Review security recommendations and enable server vulnerability scans	User3	Contributor
 
+149)
+You have a Microsoft 365 E5 subscription that uses Microsoft Defender 365.
+Your network contains an on-premises Active Directory Domain Services (AD DS) domain that syncs with Azure AD.
+You need to identify the 100 most recent sign-in attempts recorded on devices and AD DS domain controllers.
+How should you complete the KQL query? 
+To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+DeviceLogonEvents
+| extend Table = 'table1'
+| take 100
+| union (
+    IdentityLogonEvents
+    | extend Table = 'table2'
+    | take 100
+)
+| project-reorder Timestamp, Table, AccountDomain, AccountName, AccountUpn, AccountSid
+| order by Timestamp asc
+
+150)
+You have a Microsoft 365 E5 subscription that uses Microsoft Defender 365.
+Your network contains an on-premises Active Directory Domain Services (AD DS) domain that syncs with Azure AD.
+You need to identify LDAP requests by AD DS users to enumerate AD DS objects.How should you complete the KQL query? 
+To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+IdentityQueryEvents
+| where isnotempty(AccountSid)
+
+151)
+You have a Microsoft 365 E5 subscription that uses Microsoft Defender 365.
+You need to ensure that you can investigate threats by using data in the unified audit log of Microsoft Defender for Cloud Apps.
+( Case Study 3 ) What should you configure first?
+
+C. the Office 365 connector
+
+152)
+You have a custom detection rule that includes the following KQL query.
+
+AlertInfo
+| where Severity == “High”
+| distinct AlertId
+| join AlertEvidence on AlertId
+| where EntityType in (“User”, “Mailbox”)
+| where EvidenceRole == “Impacted”
+| summarize by Timestamp, AlertId, AccountName, AccountObjectId, EntityType, DeviceId, SHA256
+| join EmailEvents on $left.AccountObjectId == $right.RecipientObjectId
+| where DeliveryAction == “Delivered”
+| summarize by Timestamp, AlertId, ReportId, RecipientObjectId, RecipientEmailAddtess, EntityType, DeviceId, SHA256
+
+For each of the following statements, select Yes if True. Otherwise, select No.
+
+-The custom detection rule can be used to automate the deletion of email messages            
+from a user’s mailbox based on the RecipientEmailAddress column.	                        NO
+-The custom detection rule can be used to restrict app execution automatically 
+based on the DeviceId column.	                                                            YES
+-The custom detection rule can be used to automate the deletion of a file based 
+on the SHA256 column.	                                                                    YES
+
+153)
+You have an Azure subscription that uses Microsoft Defender for Servers Plan 1 and contains a server named Server1.
+( Case Study 3 ) You enable agentless scanning.
+You need to prevent Server1 from being scanned. 
+The solution must minimize administrative effort.
+What should you do?
+
+A. Create an exclusion tag.
+
+154)
+You need to configure Microsoft Defender for Cloud Apps to generate alerts and trigger remediation actions in response to external sharing of confidential files.
+( Case Study 3 ) Which two actions should you perform in the Microsoft 365 Defender portal? 
+Each correct answer presents part of the solution.
+
+C. From Settings, select Information Protection, select Files, and then enable file monitoring.
+F. From Settings, select Information Protection, select Azure Information Protection, 
+and then select Automatically scan new files for Azure Information Protection classification labels and content inspection warnings.
+
+155)
+Your network contains an on-premises Active Directory Domain Services (AD DS) domain that syncs with Azure AD.
+You have a Microsoft 365 E5 subscription that uses Microsoft Defender 365.
+You need to identify all the interactive authentication attempts by the users in the finance department of your company.
+How should you complete the KQL query?
+
+IdentityInfo
+| where Department == 'Finance'
+| project-rename objid = AccountObjectId
+| join IdentityLogonEvents on $left.objid == $right.AccountObjectId
+
+
+156)
+You have a Microsoft 365 E5 subscription that uses Microsoft Defender for Endpoint.
+( Case Study 3 ) You need to identify any devices that triggered a malware alert and collect evidence related to the alert. 
+The solution must ensure that you can use the results to initiate device isolation for the affected devices.
+What should you use in the Microsoft 365 Defender portal?
+
+D. Advanced hunting
+
+157)
+You have a Microsoft 365 E5 subscription that uses Microsoft Purview and contains a user named User1.
+User1 shares a Microsoft Power BI report file from the Microsoft OneDrive folder of your company to an external user by using Microsoft Teams. 
+( Case Study 3 )You need to identify which Power BI report file was shared.
+
+Answer field	Selection
+Activities	    Share file, folder, or site
+Record type	    OneDrive
+Workload	    OneDrive
+
+158)You have a Microsoft 365 subscription that uses Microsoft Purview and Microsoft Teams.
+You have a team named Team1 that has a project named Project1.
+You need to identify any Project1 files that were stored on the team site of Team1 between February 1, 2023, and February 10, 2023. 
+( case Study 3 )Which KQL query should you run?
+
+C. Project1(c:c)(date=2023-02-01..2023-02-10)
+
+160)
+You have a Microsoft 365 E5 subscription that contains 100 Windows 10 devices.
+You onboard the devices to Microsoft Defender 365. ( Case Study 3)
+You need to ensure that you can initiate remote shell connections to the onboarded devices from the Microsoft 365 Defender portal.
+What should you do first?
+
+D. Configure role-based access control (RBAC).
+
+161)
+You have a Microsoft 365 E5 subscription that uses Microsoft Defender for Endpoint.
+You need to create a detection rule that meets the following requirements:
+•Is triggered when a device that has critical software vulnerabilities was active during the last hour
+•Limits the number of duplicate resultsHow should you complete the KQL query? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+
+DeviceTvmSoftwareVulnerabilities
+| where VulnerabilitySeverityLevel == 'Critical'
+| distinct DeviceId
+| join kind=inner DeviceInfo on DeviceId
+| where Timestamp between (now(-1h)..now())
+| distinct DeviceId

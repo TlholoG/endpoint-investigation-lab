@@ -1,0 +1,23 @@
+152)
+You have a custom detection rule that includes the following KQL query.
+
+AlertInfo
+| where Severity == “High”
+| distinct AlertId
+| join AlertEvidence on AlertId
+| where EntityType in (“User”, “Mailbox”)
+| where EvidenceRole == “Impacted”
+| summarize by Timestamp, AlertId, AccountName, AccountObjectId, EntityType, DeviceId, SHA256
+| join EmailEvents on $left.AccountObjectId == $right.RecipientObjectId
+| where DeliveryAction == “Delivered”
+| summarize by Timestamp, AlertId, ReportId, RecipientObjectId, RecipientEmailAddtess, EntityType, DeviceId, SHA256
+
+For each of the following statements, select Yes if True. Otherwise, select No.
+
+-The custom detection rule can be used to automate the deletion of email messages            
+from a user’s mailbox based on the RecipientEmailAddress column.	                        NO
+-The custom detection rule can be used to restrict app execution automatically 
+based on the DeviceId column.	                                                            YES
+-The custom detection rule can be used to automate the deletion of a file based 
+on the SHA256 column.	                                                                    YES
+
