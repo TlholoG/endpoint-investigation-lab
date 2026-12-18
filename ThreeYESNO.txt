@@ -34,3 +34,80 @@ directly to the internet.                                                       
 
 -If you enable just-in-time network access controls on all virtual 
 machines, you will increase the secure score by four point.                                 YES
+
+277) 
+You have a Microsoft 365 subscription that uses Microsoft Purview and contains a Microsoft SharePoint Online site named Site1.
+Site1 contains the files shown in the following table.
+
+Name	    Author
+File1.docx	User1
+File2.docx	User2
+File3.xlsx	User3
+
+From Microsoft Purview, you create the content search queries shown in the following table.
+
+Name	    Query
+Search1	    Author:"User1" FileExtension:xlsx
+Search2	    Author:"User*" and FileExtension:*
+Search3	    Author:("User1..3”)
+
+Statements	                Yes	    No
+Search1 will return File3.	*	
+Search2 will return File1.	        *	
+Search3 will return File2.		    *
+
+
+338) 
+You have a Microsoft Sentinel workspace that has a default data retention period of 30 days. 
+The workspace contains two custom tables as shown in the following table.
+
+Name	Table plan	Interactive retention	Total retention period
+Table1	Basic	    Default	                Default
+Table2	Analytics	Default	                365
+
+Each table ingested two records per day during the past 365 days.
+You build KQL statements for use in analytic rules as shown in the following table.
+
+Name	    KQL statement
+Query1	    Table1
+            | where TimeGenerated >= ago(15)
+            | summarize count()
+Query2	    Table2
+            | where TimeGenerated >= ago(120)
+            | summarize count()
+Query3	    Table1
+            | where TimeGenerated >= ago(45)
+
+For each of the following statements, select Yes if the statement is true. 
+
+Statements	                                                                                    Yes	    No
+For Query1 to return a value of 30, you must change Table plan to Analytics.	                *	    ○
+For Query2 to return a value of 240, you must change Total retention period to 120 days.	    ○	    *
+For Query3 to return 90 rows, you must change Total retention period to 45 days.	            ○	    *
+
+
+386)  
+You have a Microsoft 365 E5 subscription that contains two users named User1 and User2. 
+You have the hunting query shown in the following exhibit. (case study adutum)
+
+1  AuditLogs
+2  | where TimeGenerated >ago(7d)
+3  | where OperationName == "Add user"
+4  | project AddedTime = TimeGenerated, user = tostring(TargetResources[0].userPrincipalName)
+5  | join (AzureActivity
+6  | where OperationName == "Create role assignment"
+7  | project OperationName, RoleAssignmentTime = TimeGenerated, user = Caller) on user
+8  | project-away user1
+
+The users perform the following actions:
+• User1 assigns User2 the Global administrator role.
+• User1 creates a new user named User3 and assigns the user a Microsoft Teams license.
+• User2 creates a new user named User4 and assigns the user the Security reader role.
+• User2 creates a new user named User5 and assigns the user the Security operator role.
+For each of the following statements, select Yes if the statement is true. 
+Otherwise, select No.
+
+Statements	                                                    Yes	No
+The query will identify the role assignment of User2.	        ○	*
+The query will identify the creation of User3.	                ○	*
+The query will identify the creation of User5.	                ○	*

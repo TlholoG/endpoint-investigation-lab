@@ -807,3 +807,11 @@ Which three actions should you perform in sequence?
 2. Configure workflow automation.
 3. Configure a trigger condition.
 
+259)
+You have an Microsoft Sentinel deployment.
+You need to query for all suspicious credential access activities.
+Which three actions should you perform in sequence? 
+
+1. From Microsoft Sentinel, select Hunting.
+2. Select Run All Queries.
+3. Filter by tactics.
