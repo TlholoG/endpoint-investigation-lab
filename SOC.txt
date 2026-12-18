@@ -815,3 +815,23 @@ Which three actions should you perform in sequence?
 1. From Microsoft Sentinel, select Hunting.
 2. Select Run All Queries.
 3. Filter by tactics.
+
+342) 
+You plan to connect an external solution that will send Common Event Format (CEF) messages to Azure Sentinel.
+You need to deploy the log forwarder. 
+( Case Study 11)Which three actions should you perform in sequence? 
+To answer, move the appropriate actions form the list of actions to the answer area and arrange them in the correct order.
+Select and Place:
+
+1. Download and install the Log Analytics agent.
+2. Set the Log Analytics agent to listen on port 25226 and forward the CEF messages to Microsoft Sentinel.
+3. Configure the syslog daemon. Restart the syslog daemon and the Log Analytics agent.
+
+346) 
+You have a Microsoft 365 E5 subscription that uses Microsoft Exchange Online.
+You need to identify phishing email messages.Which three cmdlets should you run in sequence? 
+To answer, move the appropriate cmdlets from the list of cmdlets to the answer area and arrange them in the correct order.
+
+1. Connect-ExchangeOnline
+2. New-ComplianceSearch
+3. Start-ComplianceSearch

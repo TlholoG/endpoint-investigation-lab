@@ -111,3 +111,105 @@ Statements	                                                    Yes	No
 The query will identify the role assignment of User2.	        ○	*
 The query will identify the creation of User3.	                ○	*
 The query will identify the creation of User5.	                ○	*
+
+387)
+ ( Case Study adutum ) You have the following KQL query.
+
+let IPList = _GetWatchlist('Bad_IPs');
+Event
+| where Source == "Microsoft-Windows-Sysmon"
+| where EventID == 3
+| extend EvData = parse_xml(EventData)
+| extend EventDetail = EvData.DataItem.EventData.Data
+| extend SourceIP = EventDetail.[9].["#text"], DestinationIP = EventDetail.[14].["#text"]
+| where SourceIP in (IPList) or DestinationIP in (IPList)
+| extend IPMatch = case( SourceIP in (IPList), "SourceIP", DestinationIP in (IPList), "DestinationIP", "None")
+| extend timestamp = TimeGenerated, AccountCustomEntity = UserName, HostCustomEntity = Computer, '
+IPCustomEntity = case(IPMatch == "SourceIP", SourceIP, IPMatch == "DestinationIP", DestinationIP, "None")
+
+For each of the following statements, select Yes if the statement is true. 
+Otherwise. select No.
+
+Statements	                                                Yes	No
+The UserName field is set as the account entity.	        *	○
+The watchlist cannot be updated after it is created.	    ○	*
+The IPList variable is set as the IP address entity.	    ○	*
+
+
+422) 
+You have a Microsoft 365 subscription that contains three users named User1. 
+User2 and User3 and the resources shown in the following table.
+
+Name	    Signed in user	    Microsoft Defender for Endpoint device group
+Device1	    User1	            DevGroup1
+Device2	    User2	            DevGroup1
+Device3	    User3	            DevGroup2
+
+You have a Microsoft Defender XDR detection rule named Rule1 that has the following configurations:
+* Scope: DevGroup1* File hash: File1.exe
+* Actions
+o Devices: Collect investigation packageo User: Mark as compromised 
+o Files: BlockEach user attempts to run File1.exe on their device.
+For each of the following statements, select Yes if the statement is true. 
+Otherwise, select No.NOTE: Each correct selection is worth one point.
+
+Statements	                                                    Yes	No
+File1.exe will be blocked on Device3.	                        ○	*
+User2 will be marked with a risk level of medium.	            ○	*
+An investigation package will be collected from Device1.	    *	○
+
+437) 
+Your on-premises network contains a Hyper-V cluster. 
+The cluster contains the virtual machines shown in the following table.
+
+Name	        Operating system	    Azure Connected Machine agent	    Azure Monitoring Agent
+Server1	        Windows Server 2019	    Not installed	                    Installed
+Server2	        Windows Server 2016	    Installed	                        Not installed
+Server3	        Linux Ubuntu 20.04	    Not installed	                    Installed
+
+You have a Microsoft Sentinel workspace named SW1.
+You have a data collection rule (DCR) that has the following configurations:
+• Name: DCR1
+• Destination: SW1
+• Platform type: All
+• Data collection endpoint: None
+• Data source: Windows event logs, Linux syslog
+For each of the following statements, select Yes if the statement is true. 
+Otherwise, select No.NOTE: Each correct selection is worth one point.
+
+Statements	                                                                                                Yes	No
+Server1 can be added to DCR1 as a resource and all the Windows event logs can be gathered.	                ○	*
+Server2 can be added to DCR1 as a resource and specific Windows event log events can be gathered.	        *	○
+Server3 can be added to DCR1 as a resource and all the Linux syslog data can be gathered.	                ○	*
+
+448) 
+You have an Azure subscription that contains the users shown in the following table
+Name	Role	            Scope
+User1	Contributor	        Subscription
+User2	Contributor	        Subscription
+User3	Security Reader	    Resource group
+
+The subscription contains instances of Azure Firewall as shown in the following table.
+
+Name	Log configuration	                                                    Destination
+AFW1	Unstructured logs	                                                    Log Analytics
+AFW2	Structured intrusion detection and prevention system (IDPS) logs	    Azure Event Hubs
+AFW3	Structured intrusion detection and prevention system (IDPS) logs	    Log Analytics
+
+You have a Microsoft 365 E5 subscription that uses Microsoft Copilot for Security. 
+You have the Copilot for Security role assignments shown in the following table.
+
+User	    Role
+User1	    Copilot Owner
+User2	    Copilot Contributor
+User3	    Copilot Owner
+
+Each user runs a Copilot for Security session.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+
+Statements	                                                Yes	No
+User1 can use prompts to retrieve information from AFW1.	○	*
+User2 can use prompts to retrieve information from AFW2.	○	*
+User3 can use prompts to retrieve information from AFW3.	○	*
+
